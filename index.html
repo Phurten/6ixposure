@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#032F39">
+    <title>6IXPOSURE — Your memories. Your exhibition.</title>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/landing.css">
+    <link rel="stylesheet" href="css/screens.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/fill/style.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#landing" aria-label="6IXPOSURE home">
+        <img src="assests/logo.png" alt="">
+        <span>HACK THE 6IX</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="landing-hero" id="landing" aria-labelledby="welcome-title">
+        <div class="landing-inner">
+          <div class="landing-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> A HACK THE 6IX DESIGN SPRINT PROJECT</p>
+            <h1 id="welcome-title">6IXPOSURE<span class="title-spark" aria-hidden="true"><i class="ph ph-sparkle"></i></span></h1>
+            <h2 class="tagline">Your memories. Your exhibition.</h2>
+            <p class="intro">A collaborative space to collect, curate and experience memories together.</p>
+
+            <ul class="feature-list" aria-label="What you can do">
+              <li><span aria-hidden="true"><i class="ph ph-cloud-arrow-up"></i></span><strong>Upload</strong><small>Add photos with ease</small></li>
+              <li><span aria-hidden="true"><i class="ph ph-magnifying-glass"></i></span><strong>Discover</strong><small>Find people, places, and time</small></li>
+              <li><span aria-hidden="true"><i class="ph ph-users-three"></i></span><strong>Collaborate</strong><small>Share and collect together</small></li>
+              <li><span aria-hidden="true"><i class="ph ph-sparkle"></i></span><strong>Gallery view</strong><small>Relive moments in a new way</small></li>
+            </ul>
+          </div>
+
+          <div class="hero-stage" role="img" aria-label="A floating arrangement of Hack the 6ix design sprint photos">
+            <div class="hero-orbit hero-orbit-one" aria-hidden="true"></div>
+            <div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>
+            <div class="hero-photo hero-photo--back" aria-hidden="true">
+              <img src="assests/pictures/IMG_2040.jpg" alt="">
+            </div>
+            <div class="hero-photo hero-photo--side" aria-hidden="true">
+              <img src="assests/pictures/IMG_2043.jpg" alt="">
+            </div>
+            <div class="hero-photo hero-photo--front" aria-hidden="true">
+              <img src="assests/pictures/IMG_2041.jpg" alt="">
+            </div>
+          </div>
+
+          <div class="landing-actions">
+            <div class="landing-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <button class="start-button" type="button" data-open-app>Get started <span aria-hidden="true"><i class="ph ph-arrow-right"></i></span></button>
+            <button class="account-link" type="button">I already have an account</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="app-shell" id="app-shell" hidden aria-label="6IXPOSURE app preview">
+        <header class="app-header">
+          <div class="app-header-brand"><img src="assests/logo.png" alt="6IXPOSURE logo"></div>
+          <div class="app-header-greeting">
+            <p class="screen-kicker">YOUR SPACE</p>
+            <p id="home-title">Good afternoon.</p>
+          </div>
+        </header>
+
+        <section class="app-screen" data-screen="home" aria-labelledby="home-title">
+          <div class="home-gallery-scroll" role="region" aria-label="All photos. Scroll horizontally to explore the gallery." tabindex="0">
+            <div class="home-gallery-track"></div>
+          </div>
+        </section>
+
+        <section class="app-screen" data-screen="discover" aria-labelledby="discover-title" hidden>
+          <div class="screen-header screen-header-compact">
+            <div><p class="screen-kicker">EXPLORE YOUR GALLERY</p><h2 id="discover-title">Browse</h2></div>
+            <button class="icon-button" type="button" aria-label="Search"><i class="ph ph-magnifying-glass" aria-hidden="true"></i></button>
+          </div>
+          <label class="search-field">
+            <span aria-hidden="true"><i class="ph ph-magnifying-glass"></i></span>
+            <input id="discover-search" type="search" placeholder="Search photos, people, places, albums" autocomplete="off">
+          </label>
+          <div class="filter-row" role="group" aria-label="Filter browse results">
+            <button class="filter-chip is-selected" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-chip" type="button" data-filter="people" aria-pressed="false">People</button>
+            <button class="filter-chip" type="button" data-filter="places" aria-pressed="false">Places</button>
+            <button class="filter-chip" type="button" data-filter="albums" aria-pressed="false">Albums</button>
+            <button class="filter-chip" type="button" data-filter="memories" aria-pressed="false">Memories</button>
+          </div>
+          <div class="section-heading discover-heading">
+            <div><p class="screen-kicker">EXPLORE BY</p><h3>People, places &amp; memories</h3></div>
+            <button class="text-button browse-create-album" type="button" data-create-album><i class="ph ph-plus" aria-hidden="true"></i> New album</button>
+          </div>
+          <div class="discover-grid">
+            <button class="discover-card discover-card-large" type="button" data-tags="people" data-browse-filter="people">
+              <img src="assests/pictures/IMG_2046.jpg" alt="">
+              <span><strong>People</strong><small>Photos with people</small></span>
+            </button>
+            <button class="discover-card" type="button" data-tags="places" data-browse-filter="places">
+              <img src="assests/pictures/IMG_2042.jpg" alt="">
+              <span><strong>Places</strong><small>Browse by location</small></span>
+            </button>
+            <button class="discover-card" type="button" data-tags="albums" data-browse-filter="albums">
+              <img src="assests/pictures/IMG_2045.jpg" alt="">
+              <span><strong>Albums</strong><small>Shared collections</small></span>
+            </button>
+            <button class="discover-card discover-card-wide" type="button" data-tags="memories" data-browse-filter="memories">
+              <img src="assests/pictures/IMG_2048.jpg" alt="">
+              <span><strong>Memories</strong><small>Moments from your gallery</small></span>
+            </button>
+          </div>
+          <div class="browse-results-heading">
+            <h3 class="browse-results-title">Recent photos</h3>
+            <span class="browse-results-count"></span>
+          </div>
+          <div class="browse-results" id="browse-results"></div>
+          <p class="empty-state" hidden>No matches yet. Try another search or filter.</p>
+        </section>
+
+        <section class="app-screen" data-screen="collection" aria-labelledby="collection-title" hidden>
+          <div class="collection-cover">
+            <img src="assests/pictures/IMG_2041.jpg" alt="A Hack the 6ix design sprint presentation">
+            <div class="collection-cover-shade"></div>
+            <button class="back-button" type="button" data-back aria-label="Go back"><i class="ph ph-arrow-left" aria-hidden="true"></i></button>
+            <button class="cover-menu icon-button" type="button" aria-label="More collection options"><i class="ph ph-dots-three" aria-hidden="true"></i></button>
+            <div class="collection-cover-copy">
+              <p>SHARED COLLECTION</p>
+              <h2 id="collection-title">Hack the 6ix</h2>
+              <span><span id="collection-description">Design sprint</span> · <span id="collection-photo-count">13</span> photos</span>
+              <div class="member-stack" aria-label="4 members">
+                <span>J</span><span>M</span><span>A</span><span>+1</span>
+              </div>
+            </div>
+          </div>
+          <div class="collection-toolbar">
+            <div class="collection-tabs" role="tablist" aria-label="Collection sections">
+              <button class="collection-tab is-selected" type="button" data-collection-tab="photos" role="tab" aria-selected="true">Photos</button>
+              <button class="collection-tab" type="button" data-collection-tab="timeline" role="tab" aria-selected="false">Timeline</button>
+              <button class="collection-tab" type="button" data-collection-tab="members" role="tab" aria-selected="false">Members</button>
+            </div>
+            <div class="collection-actions">
+              <button class="small-action" type="button" data-open-share><i class="ph ph-share-network" aria-hidden="true"></i> Share</button>
+              <button class="small-action small-action-light" type="button" data-open-gallery><i class="ph ph-images" aria-hidden="true"></i> Gallery view</button>
+            </div>
+          </div>
+          <div class="collection-panel" id="collection-panel" role="tabpanel"></div>
+        </section>
+
+        <section class="app-screen share-screen" data-screen="share" aria-labelledby="share-title" hidden>
+          <div class="share-screen-heading">
+            <button class="back-button back-button-inline" type="button" data-back aria-label="Back"><i class="ph ph-arrow-left" aria-hidden="true"></i></button>
+            <div><p class="screen-kicker">INVITE TO ALBUM</p><h2 id="share-title">Share collection</h2></div>
+          </div>
+          <div class="share-tabs" role="tablist" aria-label="Share options">
+            <button class="share-tab is-selected" type="button" data-share-tab="invite" role="tab" aria-selected="true">Invite</button>
+            <button class="share-tab" type="button" data-share-tab="link" role="tab" aria-selected="false">Link</button>
+          </div>
+          <div class="share-panel" id="share-panel" role="tabpanel">
+            <div class="qr-preview" aria-label="Decorative QR preview; invite links are not active yet">
+              <span class="qr-corner qr-corner-one"></span><span class="qr-corner qr-corner-two"></span><span class="qr-corner qr-corner-three"></span>
+              <span class="qr-mark">M</span>
+            </div>
+            <p class="share-hint">Invite friends to add their photos</p>
+            <p class="share-note">Invite links are a preview and won’t grant access yet.</p>
+            <button class="copy-link-button" type="button" data-copy-link><i class="ph ph-link-simple" aria-hidden="true"></i> Copy invite link</button>
+          </div>
+          <div class="share-settings">
+            <button type="button" class="share-setting" data-access-setting>
+              <span>Access</span><strong><span>Can view &amp; add</span><b><i class="ph ph-caret-right" aria-hidden="true"></i></b></strong>
+            </button>
+            <button type="button" class="share-setting" data-expiry-setting>
+              <span>Link expiry</span><strong><span>30 days</span><b><i class="ph ph-caret-down" aria-hidden="true"></i></b></strong>
+            </button>
+          </div>
+        </section>
+
+        <section class="app-screen photo-detail-screen" data-screen="detail" aria-labelledby="photo-detail-title" hidden>
+          <div class="photo-detail-topbar">
+            <button class="back-button back-button-inline" type="button" data-back aria-label="Back"><i class="ph ph-arrow-left" aria-hidden="true"></i></button>
+            <span class="photo-detail-counter"></span>
+          </div>
+          <div class="photo-detail-hero">
+            <button class="photo-detail-previous" type="button" aria-label="Previous photo"><i class="ph ph-arrow-left" aria-hidden="true"></i></button>
+            <img class="photo-detail-image" src="" alt="" draggable="false">
+            <button class="photo-detail-next" type="button" aria-label="Next photo"><i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+          </div>
+          <div class="photo-detail-content">
+            <div class="photo-detail-actions">
+              <button class="photo-detail-action" type="button" data-photo-favorite aria-pressed="false">
+                <span aria-hidden="true"><i class="ph ph-heart"></i><i class="ph-fill ph-heart"></i></span>
+                <span>Favorite</span>
+              </button>
+              <button class="photo-detail-action" type="button" data-photo-share>
+                <span aria-hidden="true"><i class="ph ph-share-network"></i></span>
+                <span>Share</span>
+              </button>
+              <button class="photo-detail-action" type="button" data-photo-more aria-expanded="false" aria-controls="photo-action-menu">
+                <span aria-hidden="true"><i class="ph ph-dots-three"></i></span>
+                <span>More</span>
+              </button>
+              <div class="photo-action-menu" id="photo-action-menu" data-photo-menu hidden>
+                <button type="button" data-photo-action="download">Download</button>
+                <button type="button" data-photo-action="edit">Edit photo</button>
+                <button type="button" data-photo-action="move">Move to collection</button>
+                <button type="button" data-photo-action="delete">Delete photo</button>
+              </div>
+            </div>
+            <h2 id="photo-detail-title"></h2>
+            <p class="photo-detail-date"></p>
+            <a class="photo-detail-location" target="_blank" rel="noreferrer">
+              <i class="ph ph-map-pin" aria-hidden="true"></i><span></span><i class="ph ph-arrow-square-out" aria-hidden="true"></i>
+            </a>
+            <button class="photo-detail-collection" type="button" data-open-collection>
+              <span class="photo-detail-collection-icon" aria-hidden="true"><i class="ph ph-images"></i></span>
+              <span><small>COLLECTION</small><strong></strong></span>
+              <i class="ph ph-caret-right" aria-hidden="true"></i>
+            </button>
+            <section class="photo-detail-people" aria-labelledby="photo-people-title">
+              <h3 id="photo-people-title">People</h3>
+              <p>No people identified yet.</p>
+              <button type="button" data-add-people>Add people</button>
+            </section>
+            <details class="photo-technical-details">
+              <summary>Technical information</summary>
+              <dl>
+                <div><dt>File type</dt><dd class="photo-detail-file-type"></dd></div>
+                <div><dt>Dimensions</dt><dd class="photo-detail-dimensions"></dd></div>
+              </dl>
+            </details>
+          </div>
+        </section>
+
+        <section class="app-screen immersive-screen" data-screen="gallery" aria-label="Immersive gallery view" hidden>
+          <div class="immersive-topbar">
+            <button class="icon-button" type="button" data-back aria-label="Close gallery view"><i class="ph ph-x" aria-hidden="true"></i></button>
+            <span class="immersive-counter">01 / 05</span>
+            <button class="icon-button" type="button" data-open-share aria-label="Share collection"><i class="ph ph-dots-three" aria-hidden="true"></i></button>
+          </div>
+          <div class="immersive-stage">
+            <button class="immersive-side immersive-previous" type="button" aria-label="Previous photo"></button>
+            <img class="immersive-photo" src="" alt="">
+            <button class="immersive-side immersive-next" type="button" aria-label="Next photo"></button>
+          </div>
+          <div class="immersive-footer">
+            <p class="immersive-caption"></p>
+            <div class="immersive-controls">
+              <button class="arrow-button immersive-prev-button" type="button" aria-label="Previous photo"><i class="ph ph-arrow-left" aria-hidden="true"></i></button>
+              <button class="arrow-button immersive-next-button" type="button" aria-label="Next photo"><i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </section>
+
+        <input id="photo-upload" type="file" accept="image/*" multiple hidden>
+        <div class="upload-progress-chip" data-upload-progress hidden>
+          <span class="upload-progress-dot" aria-hidden="true"></span>
+          <span data-upload-progress-label>Adding photos</span>
+          <button type="button" data-show-upload-progress aria-label="Show upload progress"><i class="ph ph-arrow-up-right" aria-hidden="true"></i></button>
+        </div>
+
+        <dialog class="flow-dialog" id="upload-dialog" aria-labelledby="upload-dialog-title">
+          <div class="flow-dialog-card">
+            <button class="flow-dialog-close" type="button" data-close-upload aria-label="Close upload"><i class="ph ph-x" aria-hidden="true"></i></button>
+            <div class="flow-step" data-upload-step="select">
+              <p class="screen-kicker">ADD TO YOUR GALLERY</p>
+              <h2 id="upload-dialog-title">Choose an album</h2>
+              <p class="flow-description">Pick where these photos belong, or create a new album first.</p>
+              <label class="flow-field-label" for="upload-album-select">Album</label>
+              <select class="flow-select" id="upload-album-select"></select>
+              <button class="flow-text-action" type="button" data-create-album-from-upload><i class="ph ph-plus" aria-hidden="true"></i> Create an album</button>
+              <div class="flow-dialog-actions">
+                <button class="flow-primary-action" type="button" data-choose-upload-photos>Choose multiple photos</button>
+              </div>
+            </div>
+            <div class="flow-step" data-upload-step="review" hidden>
+              <p class="screen-kicker">READY TO ADD</p>
+              <h2>Review your photos</h2>
+              <p class="flow-description" data-upload-review-copy></p>
+              <label class="upload-background-option">
+                <input type="checkbox" data-upload-background>
+                <span><strong>Continue in background</strong><small>Only while this page stays open. Uploads are a local preview.</small></span>
+              </label>
+              <div class="flow-dialog-actions">
+                <button class="flow-primary-action" type="button" data-start-upload>Start upload</button>
+                <button class="flow-secondary-action" type="button" data-edit-upload-selection>Choose different photos</button>
+              </div>
+            </div>
+            <div class="flow-step" data-upload-step="progress" hidden>
+              <p class="screen-kicker">ADDING PHOTOS</p>
+              <h2>Upload in progress</h2>
+              <p class="flow-description" data-upload-progress-copy></p>
+              <div class="upload-progress-track"><span data-upload-progress-bar></span></div>
+              <p class="upload-progress-value" data-upload-progress-value>0%</p>
+              <div class="flow-dialog-actions">
+                <button class="flow-secondary-action" type="button" data-minimize-upload hidden>Continue browsing</button>
+              </div>
+            </div>
+            <div class="flow-step" data-upload-step="complete" hidden>
+              <p class="screen-kicker">ALL SET</p>
+              <h2>Photos added</h2>
+              <p class="flow-description" data-upload-complete-copy></p>
+              <div class="flow-dialog-actions">
+                <button class="flow-primary-action" type="button" data-finish-upload>Done</button>
+              </div>
+            </div>
+          </div>
+        </dialog>
+
+        <dialog class="flow-dialog" id="create-album-dialog" aria-labelledby="create-album-title">
+          <form class="flow-dialog-card" method="dialog">
+            <button class="flow-dialog-close" type="button" data-close-album aria-label="Close create album"><i class="ph ph-x" aria-hidden="true"></i></button>
+            <p class="screen-kicker">START A COLLECTION</p>
+            <h2 id="create-album-title">Create an album</h2>
+            <p class="flow-description">Give your photos a home. Invite people to add their memories when you're ready.</p>
+            <label class="flow-field-label" for="album-title-input">Album title</label>
+            <input class="flow-text-input" id="album-title-input" type="text" maxlength="60" placeholder="e.g. Summer together" required>
+            <label class="upload-background-option album-collaboration-option">
+              <input type="checkbox" data-album-collaborative checked>
+              <span><strong>Let participants add photos</strong><small>Collaboration is a preview; guest access needs a backend.</small></span>
+            </label>
+            <div class="flow-dialog-actions">
+              <button class="flow-primary-action" type="button" data-create-album-submit>Create album</button>
+              <button class="flow-secondary-action" type="button" data-create-and-share>Create &amp; share</button>
+            </div>
+          </form>
+        </dialog>
+
+        <nav class="app-nav" aria-label="Main navigation">
+          <button class="nav-item is-active" type="button" data-open-screen="home" aria-label="Home"><span aria-hidden="true"><i class="ph ph-house"></i><i class="ph-fill ph-house"></i></span></button>
+          <button class="nav-item" type="button" data-open-screen="discover" aria-label="Browse"><span aria-hidden="true"><i class="ph ph-magnifying-glass"></i><i class="ph-fill ph-magnifying-glass"></i></span></button>
+          <button class="nav-upload" type="button" data-open-upload aria-label="Upload photos"><span><i class="ph ph-plus" aria-hidden="true"></i></span></button>
+          <button class="nav-item" type="button" data-open-screen="collection" aria-label="Collections"><span aria-hidden="true"><i class="ph ph-images"></i><i class="ph-fill ph-images"></i></span></button>
+          <button class="nav-item nav-profile" type="button" aria-label="Your profile"><span aria-hidden="true"><i class="ph ph-user"></i><i class="ph-fill ph-user"></i></span></button>
+        </nav>
+      </section>
+    </main>
+
+    <footer class="font-attribution">
+      Kalice by Margot Leveque via
+      <a href="https://www.onlinewebfonts.com" target="_blank" rel="noreferrer">OnlineWebFonts</a>,
+      licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>.
+    </footer>
+    <p class="status-message" role="status" aria-live="polite"></p>
+  </body>
+</html>
